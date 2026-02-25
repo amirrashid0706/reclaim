@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Reclaim uses Accessibility Services to monitor app usage and block overtime apps to help you stay focused.</string>
+</resources>

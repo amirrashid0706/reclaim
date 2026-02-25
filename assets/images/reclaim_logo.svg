@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100">
+  <!-- White background -->
+  <rect width="400" height="100" fill="#ffffff"/>
+
+  <!--
+    Word: "reclaim" in Inter Semibold, font-size=48
+    Split into: "recla" + "i" + "m" to precisely place leaves on 'i'
+
+    Approximate character widths at 48px Inter SemiBold:
+      r = 26px, e = 29px, c = 26px, l = 13px, a = 28px → "recla" ≈ 122px
+      i = 13px
+      m = 43px
+    Total ≈ 178px
+    Center the group at x=200: start at 200 - 89 = 111
+
+    So:
+      "recla" starts at x=111, ends at x=233 (text-anchor=start)
+      "i" starts at x=233, center at ~239.5
+      "m" starts at x=246
+
+    Leaves sit above the "i" center (~x=239) at about y=20 (top of cap height for 48px font with baseline at y=65)
+  -->
+
+  <!-- "recla" -->
+  <text
+    x="111"
+    y="66"
+    font-family="'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+    font-size="48"
+    font-weight="600"
+    fill="#1a1a1a"
+    text-anchor="start"
+    letter-spacing="-0.5"
+  >recla</text>
+
+  <!-- "i" — positioned to follow "recla" -->
+  <text
+    x="233"
+    y="66"
+    font-family="'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+    font-size="48"
+    font-weight="600"
+    fill="#1a1a1a"
+    text-anchor="start"
+    letter-spacing="-0.5"
+  >i</text>
+
+  <!-- "m" — after "i" -->
+  <text
+    x="246"
+    y="66"
+    font-family="'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+    font-size="48"
+    font-weight="600"
+    fill="#1a1a1a"
+    text-anchor="start"
+    letter-spacing="-0.5"
+  >m</text>
+
+  <!--
+    Leaves on the 'i'.
+    Center of 'i' is at approximately x=239.
+    Cap height for 48px font ≈ 34px above baseline (y=66-34=32).
+    The dot of 'i' sits around y=20, stem top around y=32.
+    We want leaves to grow from around y=26 (just above top of stem).
+
+    Left leaf: curves up-left to about (225, 12)
+    Right leaf: curves up-right to about (253, 12)
+  -->
+
+  <!-- Left leaf -->
+  <path
+    d="M 238 26 C 234 20 228 13 225 10 C 229 11 236 20 238 26 Z"
+    fill="#34C759"
+  />
+
+  <!-- Right leaf -->
+  <path
+    d="M 240 26 C 244 20 250 13 253 10 C 249 11 242 20 240 26 Z"
+    fill="#34C759"
+  />
+
+  <!-- Thin green stem from leaf base down to dot area -->
+  <line x1="239" y1="26" x2="239" y2="32" stroke="#34C759" stroke-width="1.5" stroke-linecap="round"/>
+
+</svg>

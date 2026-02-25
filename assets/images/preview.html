@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reclaim Logo Preview</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: #f0f0f0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      gap: 40px;
+    }
+
+    .preview-card {
+      background: white;
+      border-radius: 16px;
+      padding: 40px 60px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .preview-card h3 {
+      margin: 0 0 8px;
+      color: #888;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .dark-card {
+      background: #1a1a1a;
+    }
+
+    .dark-card h3 {
+      color: #555;
+    }
+
+    img {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 style="font-family:Inter,sans-serif;font-weight:600;color:#1a1a1a;margin:0;">Logo Preview</h1>
+
+  <div class="preview-card">
+    <h3>White Background</h3>
+    <img src="reclaim_logo.svg" width="320" height="80" alt="Reclaim Logo">
+  </div>
+
+  <div class="preview-card dark-card">
+    <h3 style="color:#555;">Dark Background</h3>
+    <img src="reclaim_logo.svg" width="320" height="80" alt="Reclaim Logo">
+  </div>
+
+  <div class="preview-card" style="padding:20px 30px;">
+    <h3>Small Size</h3>
+    <img src="reclaim_logo.svg" width="160" height="40" alt="Reclaim Logo Small">
+  </div>
+
+</body>
+</html>
